@@ -29,4 +29,4 @@ Finding _facts_ is your job, never the user's. When a frontier question needs a 
 
 The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
 
-Before you ask for that confirmation, restate every behaviour we agreed as an observable outcome with its number (px/s, ms, count, size). Anything that cannot be stated that way is not agreed yet.
+Before you ask for that confirmation, restate every behaviour we agreed as an observable outcome. Anything that cannot be stated that way is not agreed yet.
